@@ -1,1 +1,3 @@
-# OverSeek.wtf-assets
+# OverSeek.wtf
+
+https://discord.gg/txMpKyFCPz
